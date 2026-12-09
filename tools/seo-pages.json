@@ -19,12 +19,12 @@
     },
     "nutrition.html": {
       "type": "page",
-      "title": "Nutrition After 40 & GLP Sample Meal Days · Midlife Resurgence",
+      "title": "Nutrition After 40 & GLP Sample Meal Days \u00b7 Midlife Resurgence",
       "description": "Whole-food nutrition for men over 40: an eating playbook for GLP class medication users plus 1800, 2200 and 2500 calorie sample days from Coach Mike Gill. Not medical advice."
     },
     "training.html": {
       "type": "page",
-      "title": "Strength Training After 40: Free Programs · Midlife Resurgence",
+      "title": "Strength Training After 40: Free Programs \u00b7 Midlife Resurgence",
       "description": "Free strength training programs for men over 40 from Coach Mike Gill. Start with the Midlife Training Base: Give It a Year, Less Time Up Front, and Build the Base."
     },
     "videos.html": {
@@ -34,14 +34,14 @@
     },
     "read/index.html": {
       "type": "readhub",
-      "title": "Read: Midlife Training, Nutrition & Mindset Articles · Midlife Resurgence",
+      "title": "Read: Midlife Training, Nutrition & Mindset Articles \u00b7 Midlife Resurgence",
       "description": "Every Midlife Resurgence article from Coach Mike Gill: strength training after 40, midlife nutrition, GLP sample days and the mindset to keep showing up."
     },
     "read/why-midlife-needs-its-own-information.html": {
       "type": "article",
       "date": "2026-09-09",
       "section": "Mindset",
-      "title": "Why Midlife Needs Its Own Fitness Information · Midlife Resurgence",
+      "title": "Why Midlife Needs Its Own Fitness Information \u00b7 Midlife Resurgence",
       "description": "Coach Mike Gill on why men over 40 need training and nutrition information built for real midlife lives, not influencer templates, and why Midlife Resurgence exists."
     },
     "read/beginner-strength-training-men-over-50.html": {
@@ -83,7 +83,7 @@
       "type": "article",
       "date": "2026-09-09",
       "section": "Training",
-      "title": "Give It a Year: Why Midlife Training Stalls · Midlife Resurgence"
+      "title": "Give It a Year: Why Midlife Training Stalls \u00b7 Midlife Resurgence"
     },
     "read/less-time-up-front.html": {
       "type": "article",
@@ -94,37 +94,37 @@
       "type": "article",
       "date": "2026-09-09",
       "section": "Training",
-      "title": "Build the Base: Strength Training Patterns After 40 · Midlife Resurgence"
+      "title": "Build the Base: Strength Training Patterns After 40 \u00b7 Midlife Resurgence"
     },
     "read/eating-on-glp-class-meds.html": {
       "type": "article",
       "date": "2026-09-09",
       "section": "Nutrition",
-      "title": "Eating on GLP Class Meds When You Still Train · Midlife Resurgence"
+      "title": "Eating on GLP Class Meds When You Still Train \u00b7 Midlife Resurgence"
     },
     "read/glp-sample-day-1800.html": {
       "type": "article",
       "date": "2026-09-09",
       "section": "Nutrition",
-      "title": "1800 Calorie Whole-Food Sample Day for GLP Users · Midlife Resurgence"
+      "title": "1800 Calorie Whole-Food Sample Day for GLP Users \u00b7 Midlife Resurgence"
     },
     "read/glp-sample-day-2200.html": {
       "type": "article",
       "date": "2026-09-09",
       "section": "Nutrition",
-      "title": "2200 Calorie Whole-Food Sample Day for GLP Users · Midlife Resurgence"
+      "title": "2200 Calorie Whole-Food Sample Day for GLP Users \u00b7 Midlife Resurgence"
     },
     "read/glp-sample-day-2500.html": {
       "type": "article",
       "date": "2026-09-09",
       "section": "Nutrition",
-      "title": "2500 Calorie Whole-Food Sample Day for GLP Users · Midlife Resurgence"
+      "title": "2500 Calorie Whole-Food Sample Day for GLP Users \u00b7 Midlife Resurgence"
     },
     "read/mimic-the-young.html": {
       "type": "article",
       "date": "2026-09-22",
       "section": "Mindset",
-      "title": "Mimic the Young: Act Younger After 40 · Midlife Resurgence"
+      "title": "Mimic the Young: Act Younger After 40 \u00b7 Midlife Resurgence"
     },
     "read/too-old-is-a-quit.html": {
       "type": "article",
@@ -144,6 +144,13 @@
       "section": "Training",
       "title": "Heart-Healthy Habits for Men Over 50: A Coach's Order",
       "description": "Supplements for heart health after 50? Coach Mike Gill's honest order: move, lift, eat, sleep, no tobacco, then where omega-3s and nattokinase fit."
+    },
+    "read/best-natural-sleep-aid-men-over-50.html": {
+      "type": "article",
+      "date": "2026-12-09",
+      "section": "Recovery",
+      "title": "Best Natural Sleep Aid for Men Over 50: Habits First",
+      "description": "Best natural sleep aid for men over 50? Coach Mike Gill on habits first, what NIH says about melatonin, and where magnesium fits. 14-night test."
     }
   },
   "exclude_from_sitemap": [
