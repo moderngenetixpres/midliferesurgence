@@ -270,10 +270,122 @@
     footer a:hover { color: var(--cyan); }
     .hidden { display: none !important; }
     .err { color: #ff8a8a; font-size: 13px; margin-bottom: 10px; }
+    /* Coaching hero (top of homepage) */
+    .coach-hero {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 48px;
+      align-items: center;
+      width: min(1120px, 100%);
+      margin: 0 auto;
+      min-height: calc(100vh - 110px);
+      padding: 48px 0 56px;
+    }
+    .coach-kicker {
+      font-size: 12px;
+      letter-spacing: 0.28em;
+      color: var(--cyan);
+      font-weight: 600;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+    .coach-hero h1 {
+      font-size: clamp(44px, 6.4vw, 80px);
+      line-height: 0.96;
+    }
+    .coach-hero h1 em { font-style: normal; color: var(--cyan); }
+    .coach-sub {
+      margin-top: 22px;
+      color: var(--silver);
+      font-size: clamp(17px, 1.6vw, 20px);
+      line-height: 1.55;
+      max-width: 30em;
+    }
+    .coach-benefits {
+      list-style: none;
+      margin: 24px 0 0;
+      display: grid;
+      gap: 10px;
+    }
+    .coach-benefits li {
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.45;
+      padding-left: 26px;
+      position: relative;
+    }
+    .coach-benefits li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.5em;
+      width: 10px;
+      height: 10px;
+      border: 2px solid var(--cyan);
+      transform: rotate(45deg);
+    }
+    .coach-hero .hero-ctas { justify-content: flex-start; margin-top: 32px; }
+    .coach-hero .btn { font-size: 16px; padding: 18px 30px; }
+    .coach-hero .btn-primary { box-shadow: 0 0 28px rgba(25, 198, 230, 0.35); }
+    .coach-note { margin-top: 14px; color: var(--mute); font-size: 13px; letter-spacing: 0.03em; }
+    .coach-photo { position: relative; }
+    .coach-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      box-shadow: 0 0 40px rgba(25, 198, 230, 0.18);
+    }
+    .coach-photo figcaption {
+      margin-top: 12px;
+      color: var(--mute);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-align: center;
+    }
+    .more-divider {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      width: min(1120px, 100%);
+      margin: 8px auto 0;
+      color: var(--mute);
+      font-size: 11px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+    }
+    .more-divider::before, .more-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+    main.brand-intro { flex: none; padding: 40px 0 8px; }
+    main.brand-intro h2.brand-title {
+      font-family: Oswald, sans-serif;
+      font-weight: 600;
+      font-size: clamp(40px, 6vw, 68px);
+      letter-spacing: 0.04em;
+      line-height: 0.92;
+      text-transform: uppercase;
+    }
     @media (max-width: 800px) {
       .wrap { padding: 22px 20px; }
       .hub { grid-template-columns: 1fr 1fr; }
+      .coach-hero { grid-template-columns: 1fr; gap: 28px; min-height: 0; padding: 32px 0 40px; }
+      .coach-photo { max-width: 380px; width: 100%; margin: 0 auto; }
+      .coach-hero .hero-ctas .btn { width: 100%; text-align: center; }
       header, footer { flex-direction: column; gap: 8px; align-items: flex-start; }
+    }
+    @media (max-width: 480px) {
+      .hub { grid-template-columns: 1fr; }
     }
   </style>
 <!-- SEO:BEGIN (managed by tools/seo_build.py) -->
@@ -361,8 +473,32 @@
         <a class="btn-nav" href="/coaching.html#book">Book a Call</a>
       </div>
     </header>
-    <main>
-      <h1>Midlife<br>Resurgence</h1>
+    <section class="coach-hero" id="coaching" aria-labelledby="coach-title">
+      <div class="coach-copy">
+        <div class="coach-kicker">Online Coaching for Men 45 and Up</div>
+        <h1 id="coach-title">Get strong again.<br><em>Feel capable again.</em></h1>
+        <p class="coach-sub">Online coaching with Coach Mike Gill for men 45 and up who are done feeling like a shadow of who they used to be. Build real strength, get your confidence back, and feel capable in your body again.</p>
+        <ul class="coach-benefits">
+          <li>Strength that shows up in real life, from the gym floor to the golf course to the grandkids.</li>
+          <li>Confidence that comes back when you keep promises to yourself.</li>
+          <li>A coach with 35 years of experience who builds the plan around your week and keeps you honest.</li>
+        </ul>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="/coaching.html#book">Apply for Online Coaching</a>
+          <a class="btn btn-secondary" href="/coaching.html">See How Coaching Works</a>
+        </div>
+        <p class="coach-note">Start with a call. We talk through where you are, what you want, and whether we are a fit.</p>
+      </div>
+      <figure class="coach-photo">
+        <img src="/images/coach-mike-gill-glasses.jpg" alt="Coach Mike Gill in his gym, wearing glasses and a beanie" width="800" height="1000" />
+        <figcaption>Coach Mike Gill · 35 years of coaching</figcaption>
+      </figure>
+    </section>
+
+    <div class="more-divider">Midlife Resurgence: the show, training, nutrition and more</div>
+
+    <main class="brand-intro">
+      <h2 class="brand-title">Midlife<br>Resurgence</h2>
       <div class="rule"></div>
       <p class="lede">Podcast. Training. Nutrition. For men who are still building.</p>
       <p class="thesis">Mindset is the only way you ever get in shape.</p>
