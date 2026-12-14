@@ -387,6 +387,18 @@
     @media (max-width: 480px) {
       .hub { grid-template-columns: 1fr; }
     }
+    /* Client Results teaser */
+    .results-teaser { display:grid; grid-template-columns:auto 1fr; gap:28px; align-items:center; position:relative; z-index:2; border:1px solid var(--line); background:rgba(8,12,16,.72); padding:22px 24px; margin:0 0 32px; }
+    .results-teaser .rt-photos { display:flex; gap:10px; }
+    .results-teaser figure { margin:0; text-align:center; }
+    .results-teaser img { display:block; height:200px; width:auto; border:1px solid var(--line); }
+    .results-teaser figcaption { margin-top:6px; font-family:Oswald,sans-serif; letter-spacing:.18em; text-transform:uppercase; font-size:12px; color:var(--cyan); }
+    .results-teaser .rt-kicker { font-size:11px; letter-spacing:.28em; color:var(--cyan); font-weight:600; margin-bottom:10px; }
+    .results-teaser blockquote { margin:0; color:var(--silver); font-size:16px; line-height:1.6; }
+    .results-teaser cite { display:block; margin-top:8px; font-style:normal; color:var(--ink); font-weight:600; font-size:14px; }
+    .results-teaser .rt-note { margin:10px 0 12px; color:var(--mute); font-size:12px; }
+    .results-teaser a { color:var(--cyan); font-weight:600; font-size:14px; }
+    @media (max-width: 720px) { .results-teaser { grid-template-columns:1fr; gap:18px; justify-items:center; text-align:center; } .results-teaser img { height:180px; } }
   </style>
 <!-- SEO:BEGIN (managed by tools/seo_build.py) -->
 <link rel="canonical" href="https://midliferesurgence.com/" />
@@ -493,6 +505,28 @@
         <img src="/images/coach-mike-gill.jpg" alt="Coach Mike Gill" width="1024" height="768" style="object-position: center 30%;" />
         <figcaption>Coach Mike Gill · 35 years of coaching</figcaption>
       </figure>
+    </section>
+
+    <section class="results-teaser" aria-labelledby="rt-title">
+      <div class="rt-photos">
+        <figure>
+          <img src="/images/testimonial-strongman-before.jpg" alt="Client in his strongman years, standing beside kegs" width="179" height="314" loading="lazy" />
+          <figcaption>Before</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/testimonial-strongman-after.jpg" alt="Same client leaner and more muscular, posing in a garage gym" width="125" height="320" loading="lazy" />
+          <figcaption>After</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="rt-kicker" id="rt-title">CLIENT RESULTS</div>
+        <blockquote>
+          <p>“Mike brings a wealth of knowledge and tailors every phase to what you actually need right now for your specific goal(s). He keeps training fresh and engaging so your body and mind never go on autopilot. Thanks, Coach!”</p>
+          <cite>Pro strongman, client since 2015</cite>
+        </blockquote>
+        <p class="rt-note">Individual results vary.</p>
+        <a href="/coaching.html#client-results">See the before and after and the full story</a>
+      </div>
     </section>
 
     <div class="more-divider">Midlife Resurgence: the show, training, nutrition and more</div>

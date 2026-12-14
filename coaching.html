@@ -62,6 +62,17 @@
     .btn:hover { filter:brightness(1.08); }
     .disclaimer { margin-top:28px; color:var(--mute); font-size:12px; line-height:1.5; letter-spacing:.02em; }
     footer { margin-top:48px; color:var(--mute); font-size:12px; letter-spacing:.06em; }
+    /* Client Results */
+    .results { border:1px solid var(--line); background:rgba(8,12,16,.72); padding:22px 20px; margin:28px 0; }
+    .results h2 { margin:0 0 16px; }
+    .ba { display:flex; justify-content:center; gap:14px; margin:0 0 20px; }
+    .ba figure { margin:0; text-align:center; }
+    .ba img { display:block; height:320px; width:auto; max-width:100%; border:1px solid var(--line); }
+    .ba figcaption { margin-top:8px; font-family:Oswald,sans-serif; letter-spacing:.18em; text-transform:uppercase; font-size:13px; color:var(--cyan); }
+    .results blockquote { margin:0; padding:0 0 0 16px; border-left:2px solid var(--cyan); color:var(--silver); font-size:15px; line-height:1.65; }
+    .results cite { display:block; margin-top:10px; font-style:normal; color:var(--ink); font-weight:600; font-size:14px; }
+    .results-note { margin:14px 0 0; color:var(--mute); font-size:12px; }
+    @media (max-width:420px) { .ba { gap:10px; align-items:flex-end; } .ba img { height:auto; width:100%; max-height:300px; object-fit:contain; } .ba figure { flex:0 1 auto; min-width:0; } }
   </style>
 <!-- SEO:BEGIN (managed by tools/seo_build.py) -->
 <link rel="canonical" href="https://midliferesurgence.com/coaching.html" />
@@ -149,6 +160,25 @@
     <h2>How it works</h2>
     <p>Book a call. We do the assessment. If it’s a fit, you lock the year at the founding rate. You get the program and my number. You do the work. I keep you honest.</p>
     <p>Mindset is the only way you ever get in shape. The programming is the tool. I am the coach.</p>
+
+    <section class="results" id="client-results" aria-labelledby="results-title">
+      <h2 id="results-title">Client Results</h2>
+      <div class="ba">
+        <figure>
+          <img src="/images/testimonial-strongman-before.jpg" alt="Client in his strongman years, standing beside kegs" width="179" height="314" loading="lazy" />
+          <figcaption>Before</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/testimonial-strongman-after.jpg" alt="Same client leaner and more muscular, posing in a garage gym" width="125" height="320" loading="lazy" />
+          <figcaption>After</figcaption>
+        </figure>
+      </div>
+      <blockquote>
+        <p>“I first connected with Mike at Strongman Corporation Nationals in October 2015 right after earning my Arnold invite, and over a decade and a Pro Card later, I still trust him with my training. What stands out most is how completely he adapts programming to your current goals—shifting seamlessly from strongman prep to health and hypertrophy as I approached forty. Mike brings a wealth of knowledge and tailors every phase to what you actually need right now for your specific goal(s). He keeps training fresh and engaging so your body and mind never go on autopilot. Thanks, Coach!”</p>
+        <cite>Pro strongman, client since 2015</cite>
+      </blockquote>
+      <p class="results-note">Individual results vary.</p>
+    </section>
 
     <div class="cta-row" id="book">
       <!-- Swap href for Calendly/Cal.com when ready -->
