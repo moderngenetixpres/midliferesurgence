@@ -399,6 +399,36 @@
     .results-teaser .rt-note { margin:10px 0 12px; color:var(--mute); font-size:12px; }
     .results-teaser a { color:var(--cyan); font-weight:600; font-size:14px; }
     @media (max-width: 720px) { .results-teaser { grid-template-columns:1fr; gap:18px; justify-items:center; text-align:center; } .results-teaser img { height:180px; } }
+    .nav a.nav-read { color:var(--cyan); font-weight:600; }
+    .ha-hero-link { margin-top:10px; font-size:15px; }
+    .ha-hero-link a { color:var(--cyan); display:inline-block; padding:8px 0; text-decoration:underline; text-underline-offset:4px; }
+    .home-articles { position:relative; z-index:2; margin:0 0 36px; padding:28px 0 8px; border-top:1px solid var(--line); scroll-margin-top:16px; }
+    .ha-kicker { font-size:11px; letter-spacing:.2em; color:var(--cyan); font-weight:600; margin-bottom:10px; }
+    .home-articles h2 { font-family:Oswald,sans-serif; font-size:clamp(32px,5vw,46px); text-transform:uppercase; letter-spacing:.04em; margin-bottom:20px; }
+    .ha-featured { display:block; padding:22px; margin-bottom:20px; border:1px solid var(--cyan); background:rgba(8,12,16,.9); color:var(--ink); text-decoration:none; }
+    .ha-featured span { display:block; color:var(--cyan); font-size:12px; text-transform:uppercase; letter-spacing:.12em; margin-bottom:8px; }
+    .ha-featured strong { display:block; font-size:22px; line-height:1.3; margin-bottom:8px; }
+    .ha-featured em { display:block; font-style:normal; color:var(--silver); font-size:15px; line-height:1.5; }
+    .ha-list { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 28px; }
+    .ha-list li { border-bottom:1px solid var(--line); min-width:0; }
+    .ha-list a { display:block; padding:14px 4px; color:var(--ink); text-decoration:none; line-height:1.4; }
+    .ha-list a:hover strong,.ha-featured:hover strong { color:var(--cyan); }
+    .ha-list a strong { display:block; font-size:16px; font-weight:600; overflow-wrap:anywhere; }
+    .ha-list a span { display:block; color:var(--mute); font-size:12px; margin-top:4px; }
+    .ha-more { margin-top:20px; font-size:15px; }
+    .ha-more a { color:var(--cyan); display:inline-block; padding:8px 0; }
+    @media (max-width:720px) {
+      .ha-list { grid-template-columns:1fr; }
+      .home-articles { padding-top:22px; }
+      .ha-featured { padding:18px; }
+      .ha-featured strong { font-size:20px; }
+      .nav { gap:4px 18px; }
+      .nav a { font-size:13px; padding-top:8px; padding-bottom:8px; }
+    }
+    .top-articles { position:relative; z-index:2; display:flex; justify-content:space-between; align-items:center; gap:6px 24px; flex-wrap:wrap; margin-top:18px; padding:12px 16px; border:1px solid var(--line); background:rgba(8,12,16,.85); }
+    .top-articles a { color:var(--ink); text-decoration:none; font-size:14px; font-weight:600; line-height:1.4; padding:4px 0; }
+    .top-articles a span { display:block; color:var(--cyan); font-size:11px; text-transform:uppercase; letter-spacing:.12em; margin-bottom:3px; }
+    .top-articles a.top-all { color:var(--cyan); padding:8px 0; }
   </style>
 <!-- SEO:BEGIN (managed by tools/seo_build.py) -->
 <link rel="canonical" href="https://midliferesurgence.com/" />
@@ -479,12 +509,17 @@
     <header>
       <div class="brand">MODERN <span>GENETIX</span></div>
       <div class="nav">
+        <a class="nav-read" href="/read/">Read</a>
         <a href="#quiz">Quiz</a>
         <a href="/bio.html">Bio</a>
         <a href="/coaching.html">Hire Coach Mike</a>
         <a class="btn-nav" href="/coaching.html#book">Book a Call</a>
       </div>
     </header>
+    <div class="top-articles">
+      <a href="/read/fast-food-diet-2200-calories-200g-protein.html"><span>New article</span>Fast Food Diet: 2,200 Calories and 200 Grams of Protein</a>
+      <a class="top-all" href="#articles">See all articles ↓</a>
+    </div>
     <section class="coach-hero" id="coaching" aria-labelledby="coach-title">
       <div class="coach-copy">
         <div class="coach-kicker">Online Coaching for Men 45 and Up</div>
@@ -500,11 +535,53 @@
           <a class="btn btn-secondary" href="/coaching.html">See How Coaching Works</a>
         </div>
         <p class="coach-note">Start with a call. We talk through where you are, what you want, and whether we are a fit.</p>
+          <p class="ha-hero-link"><a href="#articles">Browse all articles</a></p>
       </div>
       <figure class="coach-photo">
         <img src="/images/coach-mike-gill.jpg" alt="Coach Mike Gill" width="1024" height="768" style="object-position: center 30%;" />
         <figcaption>Coach Mike Gill · 35 years of coaching</figcaption>
       </figure>
+    </section>
+
+    <section class="home-articles" id="articles" aria-labelledby="articles-title">
+      <div class="ha-kicker">FREE ARTICLES FROM COACH MIKE</div>
+      <h2 id="articles-title">All articles</h2>
+      <a class="ha-featured" href="/read/fast-food-diet-2200-calories-200g-protein.html">
+        <span>New · Nutrition</span>
+        <strong>Fast Food Diet: 2,200 Calories and 200 Grams of Protein</strong>
+        <em>See the calories and protein for each order, with pizza and ice cream on the menu.</em>
+      </a>
+      <ul class="ha-list">
+        <!-- HOME ARTICLES:BEGIN -->
+        <li><a href="/read/fast-food-diet-2200-calories-200g-protein.html"><strong>Fast Food Diet: 2,200 Calories and 200 Grams of Protein</strong><span>Nutrition · Dec 30, 2026</span></a></li>
+        <li><a href="/read/new-year-fitness-plan-over-40.html"><strong>Start Today, Not January 1st: A New Year Fitness Plan Over 40</strong><span>Training · Dec 29, 2026</span></a></li>
+        <li><a href="/read/cardio-vs-weights-over-40.html"><strong>Cardio vs Weights Over 40: Do Both and Plan Your Week</strong><span>Training · Dec 27, 2026</span></a></li>
+        <li><a href="/read/fitness-test-over-50.html"><strong>3 Simple Self-Checks: Grip, Chair Stands, Balance</strong><span>Training · Dec 25, 2026</span></a></li>
+        <li><a href="/read/grip-strength-after-40.html"><strong>Grip Strength After 40: Why It Matters and 3 Ways to Train It</strong><span>Training · Dec 23, 2026</span></a></li>
+        <li><a href="/read/midlife-resurgence-coach-mike-gill.html"><strong>Midlife Resurgence and Coach Mike Gill: How I Coach After 40</strong><span>Mindset · Dec 21, 2026</span></a></li>
+        <li><a href="/read/best-fitness-podcasts-men-over-40.html"><strong>Best Fitness Podcasts for Men Over 40: A Coach&#x27;s Picks</strong><span>Mindset · Dec 15, 2026</span></a></li>
+        <li><a href="/read/how-long-strength-training-results-after-40.html"><strong>How Long Until Strength Training Shows Results After 40?</strong><span>Training · Dec 13, 2026</span></a></li>
+        <li><a href="/read/best-natural-sleep-aid-men-over-50.html"><strong>Best Natural Sleep Aid for Men Over 50</strong><span>Recovery · Dec 9, 2026</span></a></li>
+        <li><a href="/read/heart-healthy-habits-men-over-50.html"><strong>Heart-Healthy Habits for Men Over 50 (Supplements Come Last)</strong><span>Training · Dec 7, 2026</span></a></li>
+        <li><a href="/read/lose-belly-fat-after-40.html"><strong>Losing Belly Fat After 40: What Actually Moves the Needle</strong><span>Training · Dec 4, 2026</span></a></li>
+        <li><a href="/read/beginner-strength-training-men-over-50.html"><strong>A 12-Week Beginner Strength Plan for Men Over 50</strong><span>Training · Dec 3, 2026</span></a></li>
+        <li><a href="/read/keep-muscle-on-glp-1.html"><strong>Keep Your Muscle on a GLP-1: A Coach&#x27;s Week</strong><span>Training · Nov 27, 2026</span></a></li>
+        <li><a href="/read/fitness-for-men-over-40.html"><strong>Fitness for Men Over 40: A Week That Survives Real Life</strong><span>Training · Nov 21, 2026</span></a></li>
+        <li><a href="/read/build-muscle-after-50.html"><strong>Building Muscle After 50: What Changes, What Doesn&#x27;t</strong><span>Training · Nov 19, 2026</span></a></li>
+        <li><a href="/read/strength-training-after-40.html"><strong>Strength Training After 40: The Only 4 Rules I Coach</strong><span>Training · Nov 17, 2026</span></a></li>
+        <li><a href="/read/too-old-is-a-quit.html"><strong>“I’m Too Old for That” Is the Softest Quit</strong><span>Mindset · Sep 24, 2026</span></a></li>
+        <li><a href="/read/mimic-the-young.html"><strong>Mimic the Young</strong><span>Mindset · Sep 22, 2026</span></a></li>
+        <li><a href="/read/why-midlife-needs-its-own-information.html"><strong>Why midlife needs its own information</strong><span>Mindset · Sep 9, 2026</span></a></li>
+        <li><a href="/read/less-time-up-front.html"><strong>Less Time Up Front, Bigger Results Later</strong><span>Training · Sep 9, 2026</span></a></li>
+        <li><a href="/read/glp-sample-day-2500.html"><strong>Sample day: 2500 calories</strong><span>Nutrition · Sep 9, 2026</span></a></li>
+        <li><a href="/read/glp-sample-day-2200.html"><strong>Sample day: 2200 calories</strong><span>Nutrition · Sep 9, 2026</span></a></li>
+        <li><a href="/read/glp-sample-day-1800.html"><strong>Sample day: 1800 calories</strong><span>Nutrition · Sep 9, 2026</span></a></li>
+        <li><a href="/read/give-it-a-year.html"><strong>Give It a Year</strong><span>Training · Sep 9, 2026</span></a></li>
+        <li><a href="/read/eating-on-glp-class-meds.html"><strong>Eating on GLP class meds when you still want to train and live</strong><span>Nutrition · Sep 9, 2026</span></a></li>
+        <li><a href="/read/build-the-base.html"><strong>Build the Base</strong><span>Training · Sep 9, 2026</span></a></li>
+        <!-- HOME ARTICLES:END -->
+      </ul>
+      <p class="ha-more"><a href="/read/">Open the Read page</a></p>
     </section>
 
     <section class="results-teaser" aria-labelledby="rt-title">
@@ -541,10 +618,10 @@
         <a class="btn btn-secondary" href="/coaching.html#book">Book a Call with Coach Mike</a>
       </div>
       <section class="hub">
-        <a class="card" href="/read/too-old-is-a-quit.html">
+        <a class="card" href="/read/">
           <kbd>01</kbd>
           <h2>Read</h2>
-          <p>“I’m too old for that” is the softest quit. Mimic the Young — refuse the line.</p>
+          <p>All articles on training, nutrition and mindset.</p>
         </a>
         <a class="card" href="/training.html">
           <kbd>02</kbd>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fast Food Diet: 2200 Calories and 200g Protein</title>
+  <meta name="description" content="A fast food diet with 3 meals and a snack for about 2,200 calories and 200 g of protein. Mix and match breakfast, lunch, dinner, pizza and ice cream." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#050608; --ink:#f4f6f8; --silver:#c5cdd4; --mute:#8b939c; --cyan:#19c6e6; --line:rgba(25,198,230,.35); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+    .wrap { max-width:720px; margin:0 auto; padding:28px 24px 64px; }
+    header { display:flex; justify-content:space-between; align-items:center; margin-bottom:48px; }
+    a { color:var(--cyan); text-decoration:none; }
+    .brand { letter-spacing:.34em; font-size:11px; font-weight:600; color:var(--silver); }
+    .brand span { color:var(--cyan); }
+    .kicker { font-size:11px; letter-spacing:.28em; color:var(--cyan); font-weight:600; margin-bottom:12px; }
+    h1 { font-family:Oswald,sans-serif; font-size:clamp(36px,7vw,56px); letter-spacing:.04em; text-transform:uppercase; line-height:1; }
+    .lede { color:var(--silver); margin:18px 0 24px; }
+    .hero { width:100%; height:auto; display:block; margin:0 0 28px; border-radius:4px; }
+    .rule { width:72px; height:2px; background:var(--cyan); margin:0 0 36px; }
+    h2 { font-family:Oswald,sans-serif; font-size:22px; letter-spacing:.04em; text-transform:uppercase; margin:36px 0 14px; }
+    p { color:var(--silver); line-height:1.65; margin-bottom:16px; font-size:16px; }
+    ul { margin:0 0 20px 18px; color:var(--silver); line-height:1.6; }
+    li { margin-bottom:8px; }
+    .disclaimer { margin-top:28px; color:var(--mute); font-size:12px; line-height:1.5; letter-spacing:.02em; }
+    footer { margin-top:48px; color:var(--mute); font-size:12px; letter-spacing:.06em; }
+    h3 { font-size:17px; line-height:1.4; margin:24px 0 8px; }
+    .jump { display:flex; flex-wrap:wrap; gap:10px; margin:20px 0 24px; }
+    .jump a { display:inline-block; padding:10px 14px; border:1px solid var(--line); border-radius:4px; font-size:14px; font-weight:600; }
+    h2[id] { scroll-margin-top:16px; }
+    table.menu { width:100%; table-layout:fixed; border-collapse:collapse; margin:20px 0; color:var(--silver); font-size:15px; line-height:1.4; }
+    .menu th,.menu td { padding:12px 8px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); overflow-wrap:break-word; }
+    .menu thead th { color:var(--cyan); background:#0a0c10; font-size:12px; letter-spacing:.04em; text-transform:uppercase; }
+    .menu tbody th { color:var(--ink); font-weight:500; }
+    .menu .chain { width:24%; } .menu .item { width:44%; } .menu .cal { width:16%; } .menu .pro { width:16%; }
+    .menu-card { margin:20px 0 28px; }
+    .menu-card img { display:block; width:100%; height:auto; border-radius:4px; border:1px solid var(--line); }
+    .menu-card figcaption { color:var(--mute); font-size:13px; margin-top:8px; }
+    .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+    @media (max-width:560px) {
+      .wrap { padding:20px 16px 48px; }
+      header { flex-wrap:wrap; gap:12px; margin-bottom:32px; }
+      .menu colgroup { display:none; }
+      table.menu, .menu tbody { display:block; width:100%; }
+      .menu thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+      .menu tbody tr { display:grid; grid-template-columns:1fr 1fr; padding:14px; border:1px solid var(--line); border-radius:4px; margin-bottom:10px; background:#0a0c10; gap:4px 12px; }
+      .menu th,.menu td { display:block; padding:0; border:0; }
+      .menu td:nth-child(1) { grid-column:1 / -1; color:var(--cyan); font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; }
+      .menu tbody th { grid-column:1 / -1; font-size:16px; line-height:1.45; margin-bottom:6px; }
+      .menu td:nth-child(3)::after { content:" calories"; }
+      .menu td:nth-child(4)::after { content:" protein"; }
+      .menu td:nth-child(3),.menu td:nth-child(4) { font-weight:600; color:var(--ink); }
+    }
+  </style>
+<!-- SEO:BEGIN (managed by tools/seo_build.py) -->
+<link rel="canonical" href="https://midliferesurgence.com/read/fast-food-diet-2200-calories-200g-protein.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:site_name" content="Midlife Resurgence" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Fast Food Diet: 2200 Calories and 200g Protein" />
+<meta property="og:description" content="A fast food diet with 3 meals and a snack for about 2,200 calories and 200 g of protein. Mix and match breakfast, lunch, dinner, pizza and ice cream." />
+<meta property="og:url" content="https://midliferesurgence.com/read/fast-food-diet-2200-calories-200g-protein.html" />
+<meta property="og:image" content="https://midliferesurgence.com/images/midlife-resurgence-og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@prostrongman" />
+<meta name="twitter:title" content="Fast Food Diet: 2200 Calories and 200g Protein" />
+<meta name="twitter:description" content="A fast food diet with 3 meals and a snack for about 2,200 calories and 200 g of protein. Mix and match breakfast, lunch, dinner, pizza and ice cream." />
+<meta name="twitter:image" content="https://midliferesurgence.com/images/midlife-resurgence-og.jpg" />
+<meta property="article:published_time" content="2026-12-30" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Fast Food Diet: 2,200 Calories and 200 Grams of Protein",
+   "description": "A fast food diet with 3 meals and a snack for about 2,200 calories and 200 g of protein. Mix and match breakfast, lunch, dinner, pizza and ice cream.",
+   "image": [
+    "https://midliferesurgence.com/images/midlife-resurgence-og.jpg"
+   ],
+   "datePublished": "2026-12-30",
+   "dateModified": "2026-12-30",
+   "articleSection": "Nutrition",
+   "author": {
+    "@type": "Person",
+    "name": "Mike Gill",
+    "url": "https://midliferesurgence.com/bio.html"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Modern Genetix",
+    "url": "https://moderngenetix.com"
+   },
+   "mainEntityOfPage": "https://midliferesurgence.com/read/fast-food-diet-2200-calories-200g-protein.html",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Midlife Resurgence",
+    "url": "https://midliferesurgence.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can I mix meals from different restaurants?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can. Choose any single row from each of the 4 tables, and the daily ranges above still apply. If you add food from a second row in the same meal, count those extra calories and that protein yourself."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I eat pizza and ice cream on this plan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The Domino's dinner counts half of a small 10 inch thin crust grilled chicken pizza. You can also pick the Wendy's Frosty as your snack, or get a vanilla cone from McDonald's or Dairy Queen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where do the protein shakes fit in?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Several meals use a ready made protein shake, which makes it easy to bring protein with you when you're out all day. Every table also has at least one option without a shake."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is 2,200 calories right for everyone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. What you need depends on your body size and how active you are. This menu is for someone whose target is around 2,200 calories and 200 grams of protein."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Midlife Resurgence",
+     "item": "https://midliferesurgence.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Read",
+     "item": "https://midliferesurgence.com/read/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Fast Food Diet: 2,200 Calories and 200 Grams of Protein",
+     "item": "https://midliferesurgence.com/read/fast-food-diet-2200-calories-200g-protein.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- SEO:END -->
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/">MODERN <span>GENETIX</span></a>
+      <span><a href="/read/">Read</a> · <a href="/training.html">Training</a> · <a href="/">Back</a></span>
+    </header>
+    <div class="kicker">NUTRITION · MIDLIFE RESURGENCE</div>
+    <h1>Fast Food Diet: 2,200 Calories and 200 Grams of Protein</h1>
+    <p class="lede">Pick one row from each table below. You can mix and match them however you want.</p>
+    <div class="rule"></div>
+    <p>This fast food diet gives you 3 meals a day plus a snack. Any combination below comes out to about 1,990 to 2,380 calories and 193 to 224 grams of protein. I put together 5 choices for each meal and 5 for the snack, so you don't have to eat the same thing every day.</p>
+<p>I've coached for 35 years, and I became a pro strongman in 2008. A lot of the people I train don't have time to cook every meal. They figure the drive thru means ordering whatever combo is on the board. You can do better if you decide what to order before you pull up to the speaker.</p>
+<p>I still prefer whole food cooked at home. But when work runs late or you're spending the day in the car, it helps to have an order already planned. I made room for pizza and ice cream too.</p>
+
+<h2>How to use the menu</h2>
+<p>Choose one row from each table and eat everything listed in that row. The next day, pick something else if you're sick of chicken. Tap a graphic to open it full size if you want to save it to your phone.</p>
+<nav class="jump" aria-label="Jump to a meal"><a href="#breakfast">Breakfast</a><a href="#lunch">Lunch</a><a href="#dinner">Dinner</a><a href="#snack">Snack</a></nav>
+<p>A few meals use more than one restaurant, so grab one part earlier in the day. The large fruit cups in these counts are Chick-fil-A's. That chain is closed on Sundays, so check your options before planning around it.</p>
+
+<h2 id="breakfast">Breakfast</h2>
+<p>I like getting protein into breakfast so you aren't trying to catch up at 8 PM. Ready made shakes are a convenient way to do that. Buy them ahead of time and keep one with you.</p>
+<table class="menu">
+<caption class="sr">Breakfast: choose one option</caption>
+<colgroup><col class="chain"><col class="item"><col class="cal"><col class="pro"></colgroup>
+<thead><tr><th scope="col">Chain</th><th scope="col">Item</th><th scope="col">Calories</th><th scope="col">Protein</th></tr></thead>
+<tbody>
+<tr><td>Chick-fil-A</td><th scope="row">Egg White Grill + 8 ct Grilled Nuggets + Large Fruit Cup</th><td>550</td><td>53 g</td></tr>
+<tr><td>McDonald&#x27;s</td><th scope="row">Egg McMuffin + Premier Protein 30g shake</th><td>470</td><td>47 g</td></tr>
+<tr><td>Chick-fil-A</td><th scope="row">Egg White Grill + Fairlife Core Power 26g shake</th><td>470</td><td>53 g</td></tr>
+<tr><td>Starbucks</td><th scope="row">2 Egg White &amp; Roasted Red Pepper Egg Bites + Koia Vanilla Shake</th><td>520</td><td>44 g</td></tr>
+<tr><td>McDonald&#x27;s + Chick-fil-A</td><th scope="row">Egg McMuffin + 8 ct Grilled Nuggets + 1% Low Fat Milk Jug</th><td>540</td><td>50 g</td></tr>
+</tbody>
+</table>
+<figure class="menu-card">
+<a href="/read/images/fast-food-diet-breakfast.jpg"><img src="/read/images/fast-food-diet-breakfast.jpg" alt="Breakfast options for the fast food diet: Chick-fil-A, Egg White Grill + 8 ct Grilled Nuggets + Large Fruit Cup, 550 calories and 53 g protein; McDonald&#x27;s, Egg McMuffin + Premier Protein 30g shake, 470 calories and 47 g protein; Chick-fil-A, Egg White Grill + Fairlife Core Power 26g shake, 470 calories and 53 g protein; Starbucks, 2 Egg White &amp; Roasted Red Pepper Egg Bites + Koia Vanilla Shake, 520 calories and 44 g protein; McDonald&#x27;s + Chick-fil-A, Egg McMuffin + 8 ct Grilled Nuggets + 1% Low Fat Milk Jug, 540 calories and 50 g protein." width="1200" height="1200" loading="lazy" decoding="async" /></a>
+<figcaption>Breakfast card. Tap the image to open it full size.</figcaption>
+</figure>
+<h2 id="lunch">Lunch</h2>
+<p>You'll see a lot of grilled chicken here. That's on purpose, because it gets you a pile of protein without eating up all your calories.</p>
+<table class="menu">
+<caption class="sr">Lunch: choose one option</caption>
+<colgroup><col class="chain"><col class="item"><col class="cal"><col class="pro"></colgroup>
+<thead><tr><th scope="col">Chain</th><th scope="col">Item</th><th scope="col">Calories</th><th scope="col">Protein</th></tr></thead>
+<tbody>
+<tr><td>Chick-fil-A</td><th scope="row">Grilled Chicken Club (American cheese) + Premier Protein 30g shake</th><td>650</td><td>64 g</td></tr>
+<tr><td>Chick-fil-A</td><th scope="row">Grilled Chicken Sandwich + 12 ct Grilled Nuggets</th><td>590</td><td>66 g</td></tr>
+<tr><td>Popeyes + Chick-fil-A</td><th scope="row">3 pc Blackened Tenders + Grilled Chicken Club (American cheese)</th><td>660</td><td>62 g</td></tr>
+<tr><td>Panda Express + Popeyes</td><th scope="row">Grilled Asian Chicken + 3 pc Blackened Tenders + Large Fruit Cup</th><td>590</td><td>65 g</td></tr>
+<tr><td>Wendy&#x27;s</td><th scope="row">Grilled Chicken Ranch Wrap + Premier Protein 30g shake + Large Fruit Cup</th><td>700</td><td>58 g</td></tr>
+</tbody>
+</table>
+<figure class="menu-card">
+<a href="/read/images/fast-food-diet-lunch.jpg"><img src="/read/images/fast-food-diet-lunch.jpg" alt="Lunch options for the fast food diet: Chick-fil-A, Grilled Chicken Club (American cheese) + Premier Protein 30g shake, 650 calories and 64 g protein; Chick-fil-A, Grilled Chicken Sandwich + 12 ct Grilled Nuggets, 590 calories and 66 g protein; Popeyes + Chick-fil-A, 3 pc Blackened Tenders + Grilled Chicken Club (American cheese), 660 calories and 62 g protein; Panda Express + Popeyes, Grilled Asian Chicken + 3 pc Blackened Tenders + Large Fruit Cup, 590 calories and 65 g protein; Wendy&#x27;s, Grilled Chicken Ranch Wrap + Premier Protein 30g shake + Large Fruit Cup, 700 calories and 58 g protein." width="1200" height="1200" loading="lazy" decoding="async" /></a>
+<figcaption>Lunch card. Tap the image to open it full size.</figcaption>
+</figure>
+<h2 id="dinner">Dinner</h2>
+<p>Yes, there's pizza. Stick to half of the small Domino's, because that's the portion I counted. Save the other half for another day.</p>
+<table class="menu">
+<caption class="sr">Dinner: choose one option</caption>
+<colgroup><col class="chain"><col class="item"><col class="cal"><col class="pro"></colgroup>
+<thead><tr><th scope="col">Chain</th><th scope="col">Item</th><th scope="col">Calories</th><th scope="col">Protein</th></tr></thead>
+<tbody>
+<tr><td>Domino&#x27;s + Chick-fil-A</td><th scope="row">½ Small 10&quot; Thin Crust Grilled Chicken Pizza + 12 ct Grilled Nuggets</th><td>630</td><td>58 g</td></tr>
+<tr><td>Panda Express + Chick-fil-A</td><th scope="row">Grilled Teriyaki Chicken + Grilled Chicken Sandwich</th><td>690</td><td>64 g</td></tr>
+<tr><td>Popeyes + Chick-fil-A</td><th scope="row">3 pc Blackened Tenders + Grilled Chicken Sandwich + Large Fruit Cup</th><td>680</td><td>57 g</td></tr>
+<tr><td>Popeyes + Starbucks</td><th scope="row">5 pc Blackened Tenders + Koia Vanilla Shake + Large Fruit Cup</th><td>580</td><td>68 g</td></tr>
+<tr><td>Chick-fil-A</td><th scope="row">Grilled Chicken Club (American cheese) + 8 ct Grilled Nuggets</th><td>620</td><td>59 g</td></tr>
+</tbody>
+</table>
+<figure class="menu-card">
+<a href="/read/images/fast-food-diet-dinner.jpg"><img src="/read/images/fast-food-diet-dinner.jpg" alt="Dinner options for the fast food diet: Domino&#x27;s + Chick-fil-A, ½ Small 10&quot; Thin Crust Grilled Chicken Pizza + 12 ct Grilled Nuggets, 630 calories and 58 g protein; Panda Express + Chick-fil-A, Grilled Teriyaki Chicken + Grilled Chicken Sandwich, 690 calories and 64 g protein; Popeyes + Chick-fil-A, 3 pc Blackened Tenders + Grilled Chicken Sandwich + Large Fruit Cup, 680 calories and 57 g protein; Popeyes + Starbucks, 5 pc Blackened Tenders + Koia Vanilla Shake + Large Fruit Cup, 580 calories and 68 g protein; Chick-fil-A, Grilled Chicken Club (American cheese) + 8 ct Grilled Nuggets, 620 calories and 59 g protein." width="1200" height="1200" loading="lazy" decoding="async" /></a>
+<figcaption>Dinner card. Tap the image to open it full size.</figcaption>
+</figure>
+<h2 id="snack">Snack</h2>
+<p>I put ice cream on here because people quit diets when they're bored. You can have a Frosty and still hit your protein.</p>
+<table class="menu">
+<caption class="sr">Snack: choose one option</caption>
+<colgroup><col class="chain"><col class="item"><col class="cal"><col class="pro"></colgroup>
+<thead><tr><th scope="col">Chain</th><th scope="col">Item</th><th scope="col">Calories</th><th scope="col">Protein</th></tr></thead>
+<tbody>
+<tr><td>Wendy&#x27;s</td><th scope="row">Jr. Vanilla Frosty + Premier Protein 30g shake</th><td>350</td><td>36 g</td></tr>
+<tr><td>McDonald&#x27;s</td><th scope="row">Vanilla Cone + Premier Protein 30g shake</th><td>360</td><td>35 g</td></tr>
+<tr><td>Dairy Queen</td><th scope="row">Kids Vanilla Cone + Premier Protein 30g shake + Large Fruit Cup</th><td>440</td><td>35 g</td></tr>
+<tr><td>Popeyes + McDonald&#x27;s</td><th scope="row">3 pc Blackened Tenders + 1% Low Fat Milk Jug + Large Fruit Cup</th><td>390</td><td>37 g</td></tr>
+<tr><td>Chick-fil-A + McDonald&#x27;s</td><th scope="row">8 ct Grilled Nuggets + Large Fruit Cup + 1% Low Fat Milk Jug</th><td>350</td><td>34 g</td></tr>
+</tbody>
+</table>
+<figure class="menu-card">
+<a href="/read/images/fast-food-diet-snack.jpg"><img src="/read/images/fast-food-diet-snack.jpg" alt="Snack options for the fast food diet: Wendy&#x27;s, Jr. Vanilla Frosty + Premier Protein 30g shake, 350 calories and 36 g protein; McDonald&#x27;s, Vanilla Cone + Premier Protein 30g shake, 360 calories and 35 g protein; Dairy Queen, Kids Vanilla Cone + Premier Protein 30g shake + Large Fruit Cup, 440 calories and 35 g protein; Popeyes + McDonald&#x27;s, 3 pc Blackened Tenders + 1% Low Fat Milk Jug + Large Fruit Cup, 390 calories and 37 g protein; Chick-fil-A + McDonald&#x27;s, 8 ct Grilled Nuggets + Large Fruit Cup + 1% Low Fat Milk Jug, 350 calories and 34 g protein." width="1200" height="1200" loading="lazy" decoding="async" /></a>
+<figcaption>Snack card. Tap the image to open it full size.</figcaption>
+</figure>
+
+<h2>An example day</h2>
+<p>Start with the first breakfast, the Chick-fil-A Egg White Grill with grilled nuggets and fruit. For lunch, get the Chick-fil-A Grilled Chicken Club and a Premier Protein shake. Have the Domino's pizza dinner with 12 grilled nuggets, then have the Wendy's Jr. Vanilla Frosty with another protein shake for your snack.</p>
+<p>That's 2,180 calories and 211 grams of protein. Pretty decent for a day that includes pizza.</p>
+
+<h2>Watch what you add on</h2>
+<p>The counts are for the food listed in each row. If you add fries, you're adding calories that aren't in the totals. The same goes for other sides and sweet drinks. Drink water and check the restaurant's app if you swap something.</p>
+<p>Restaurants change their menus and portions, so check their current nutrition info if something looks different. If you don't need 2,200 calories or 200 grams of protein, don't force yourself to eat this whole plan. Use targets that fit your size and your training.</p>
+
+<h2>FAQ: Fast food diet and protein</h2>
+<h3>Can I mix meals from different restaurants?</h3>
+<p>You can. Choose any single row from each of the 4 tables, and the daily ranges above still apply. If you add food from a second row in the same meal, count those extra calories and that protein yourself.</p>
+<h3>Can I eat pizza and ice cream on this plan?</h3>
+<p>Yes. The Domino's dinner counts half of a small 10 inch thin crust grilled chicken pizza. You can also pick the Wendy's Frosty as your snack, or get a vanilla cone from McDonald's or Dairy Queen.</p>
+<h3>Where do the protein shakes fit in?</h3>
+<p>Several meals use a ready made protein shake, which makes it easy to bring protein with you when you're out all day. Every table also has at least one option without a shake.</p>
+<h3>Is 2,200 calories right for everyone?</h3>
+<p>No. What you need depends on your body size and how active you are. This menu is for someone whose target is around 2,200 calories and 200 grams of protein.</p>
+
+    <h2>Keep going</h2>
+    <ul>
+      <li><a href="/read/eating-on-glp-class-meds.html">Eating on GLP class meds when you still want to train and live</a></li>
+      <li><a href="/read/keep-muscle-on-glp-1.html">Keep Your Muscle on a GLP-1: A Coach&#x27;s Week</a></li>
+      <li><a href="/nutrition.html">More nutrition articles and meal cards</a></li>
+      <li><a href="/read/">All articles</a></li>
+    </ul>
+    <p>Yours in health<br>Coach Mike Gill,<br>The Midlife Resurgence: A Modern Genetix show</p>
+    <p class="disclaimer">I am not a doctor. This is not medical advice. Talk to your physician before you start a fitness or nutrition program.</p>
+    <footer>The Midlife Resurgence · a Modern Genetix show</footer>
+  </div>
+</body>
+</html>

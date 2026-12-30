@@ -233,6 +233,23 @@ def build_read_hub(infos):
     if old_core != page:
         open('read/index.html', 'w', encoding='utf-8').write(page)
 
+def build_home_articles(infos):
+    path = 'index.html'
+    h = open(path, encoding='utf-8').read()
+    start, end = '<!-- HOME ARTICLES:BEGIN -->', '<!-- HOME ARTICLES:END -->'
+    if start not in h or end not in h:
+        return
+    arts = [(p, i) for p, i in infos.items() if i['cfg'].get('type') == 'article' and not i['cfg'].get('noindex')]
+    arts.sort(key=lambda x: (x[1]['date'], x[0]), reverse=True)
+    rows = []
+    for p, i in arts:
+        d = datetime.date.fromisoformat(i['date']).strftime('%b %-d, %Y')
+        rows.append(f'        <li><a href="/{p}"><strong>{esc(i["h1"])}</strong><span>{esc(i["cfg"].get("section", "Read"))} · {d}</span></a></li>')
+    generated = start + '\n' + '\n'.join(rows) + '\n        ' + end
+    new = re.sub(re.escape(start) + r'.*?' + re.escape(end), lambda m: generated, h, flags=re.S)
+    if new != h:
+        open(path, 'w', encoding='utf-8').write(new)
+
 def build_sitemap(infos):
     rows = []
     for p in sorted(infos, key=lambda x: (x != 'index.html', x)):
@@ -254,6 +271,7 @@ if __name__ == '__main__':
         if p == 'read/index.html': continue
         infos[p] = page_info(p, open(p, encoding='utf-8').read())
     build_read_hub(infos)
+    build_home_articles(infos)
     infos = {}
     for p in pages:
         if p in CFG.get('exclude_from_sitemap', []) or not os.path.exists(p): continue
