@@ -207,6 +207,13 @@
       "section": "Nutrition",
       "title": "Fast Food Diet: 2200 Calories and 200g Protein",
       "description": "A fast food diet with 3 meals and a snack for about 2,200 calories and 200 g of protein. Mix and match breakfast, lunch, dinner, pizza and ice cream."
+    },
+    "read/sandbag-workout-over-40.html": {
+      "type": "article",
+      "date": "2026-12-31",
+      "section": "Training",
+      "title": "Sandbag Workout Over 40: A Full-Body Session at Home",
+      "description": "A sandbag workout over 40 you can do at home: a safe pickup, 6 full-body moves, carries for conditioning, and what weight to start with."
     }
   },
   "exclude_from_sitemap": [
